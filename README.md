@@ -63,8 +63,6 @@
 <div align = "center">
   
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31psldwquemrzu5sm6kmtxlcj3di&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile)
-  
-![Alt text](https://spotify-recently-played-readme.vercel.app/api?user=gfg09h6v7nu7kn2jyf95z2bpx&unique={true|1|on|yes})
 
 
 
