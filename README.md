@@ -7,13 +7,13 @@
 
 ## <img src="/assets/stackoverflow.gif" width="30"> Tech Stack
 
-### <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="icon" width="25" /> Frontend Development
+### ⚛️ Frontend Development
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white)
-### <img src="https://techstack-generator.vercel.app/sass-icon.svg" alt="icon" width="25"> Styling & UI
+### 🎨 Styling & UI
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Ant-Design](https://img.shields.io/badge/-AntDesign-%230170FE?style=for-the-badge&logo=ant-design&logoColor=white)
-### <img src="https://techstack-generator.vercel.app/nginx-icon.svg" alt="icon" width="25"> Backend Development
+### ⚙️ Backend Development
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
-### <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="icon" width="22"> Programming Languages
+### ☕ Programming Languages
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
 
 ---
@@ -22,11 +22,11 @@
 
 <div align="center">
 
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=ViiHAA&theme=synthwave&fire=F22807&hide_border=false&card_width=1000)
+![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app/?user=ViiHAA&theme=synthwave&fire=F22807&hide_border=false&card_width=1000)
   
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ViiHAA&theme=synthwave&hide_border=false&include_all_commits=true&count_private=true&show_icons=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=ViiHAA&theme=synthwave&hide_border=false&include_all_commits=true&show_icons=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ViiHAA&theme=synthwave&layout=normal&card_width=1000)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ViiHAA&theme=synthwave&layout=normal&card_width=1000)
 
 </div>
 
@@ -36,7 +36,7 @@
 
 <div align="center">
 
-[![Vihanga's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=ViiHAA&theme=rogue&hide_border=true)](https://github.com/ViiHAA)
+[![Vihanga's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ViiHAA&theme=rogue&hide_border=true)](https://github.com/ViiHAA)
 
 
 </div>
@@ -46,8 +46,9 @@
 ## <img src="https://cdn.pixabay.com/animation/2022/10/27/12/57/12-57-22-874_512.gif" width="30"> Random Dev Quote
 <div align="center">
   
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+![Random developer quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
+</div>
 
 ---
 
@@ -57,18 +58,16 @@
 
 ---
 
-<div align="left">
-
 ## <img src="https://i.pinimg.com/originals/de/58/4d/de584db3307b8631ddde6b432830dbcf.gif" width="30"> Currently Vibing to...
-<div align = "center">
+<div align="center">
   
-[![spotify-github-profile]([https://spotify-github-profile.kittinanx.com/api/view?uid=31psldwquemrzu5sm6kmtxlcj3di&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color_cover=true](https://spotify-github-profile.kittinanx.com/api/view?uid=31psldwquemrzu5sm6kmtxlcj3di&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false))](https://github.com/kittinan/spotify-github-profile)
+[![Spotify now playing](https://spotify-github-profile.kittinanx.com/api/view?uid=31psldwquemrzu5sm6kmtxlcj3di&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color_cover=true)](https://open.spotify.com/user/31psldwquemrzu5sm6kmtxlcj3di)
 
 
 #### ⭐ From [ViiHAA](https://github.com/ViiHAA)
 
 
-### <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" alt="icon" width="20"> [vwahudeniya@gmail.com](mailto:vwahundeniya@gmail.com) <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="20" style="transform:rotate scaleX(-1);">
+### <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" alt="Email" width="20"> [vwahundeniya@gmail.com](mailto:vwahundeniya@gmail.com) <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" alt="Email" width="20" style="transform: scaleX(-1);">
 
 </div>
 <br>
