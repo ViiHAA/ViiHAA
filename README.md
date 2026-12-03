@@ -62,8 +62,7 @@
 ## <img src="https://i.pinimg.com/originals/de/58/4d/de584db3307b8631ddde6b432830dbcf.gif" width="30"> Currently Vibing to...
 <div align = "center">
   
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31psldwquemrzu5sm6kmtxlcj3di&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile)
-
+[![spotify-github-profile]([https://spotify-github-profile.kittinanx.com/api/view?uid=31psldwquemrzu5sm6kmtxlcj3di&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color_cover=true](https://spotify-github-profile.kittinanx.com/api/view?uid=31psldwquemrzu5sm6kmtxlcj3di&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false))](https://github.com/kittinan/spotify-github-profile)
 
 
 #### ⭐ From [ViiHAA](https://github.com/ViiHAA)
